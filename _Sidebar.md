@@ -1,6 +1,6 @@
 ## ⚙️ 基础
 - [🏡 首页](https://github.com/embykeeper/embykeeper/wiki)
-- [📖 安装指南](https://github.com/embykeeper/embykeeper/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
+- [📖 安装指南](https://github.com/embykeeper/embykeeper/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97) **(从这里开始)**
   - [🐧 Linux 安装](https://github.com/embykeeper/embykeeper/wiki/Linux-%E5%AE%89%E8%A3%85)
     - [🐳 Docker 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-%E9%83%A8%E7%BD%B2)
     - [🐳 Docker Compose 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-Compose-%E9%83%A8%E7%BD%B2)
