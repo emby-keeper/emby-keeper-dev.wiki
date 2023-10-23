@@ -1,4 +1,4 @@
-# 配置与部署
+## 配置与部署
 
 Embykeeper 可以通过 `docker` 部署, 您需 [安装 docker](https://yeasy.gitbook.io/docker_practice/install), 然后执行:
 
@@ -83,7 +83,7 @@ docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 
 恭喜您！您已经成功部署了 Embykeeper.
 
-# 后台运行
+## 后台运行
 
 为了让 Embykeeper 长期后台运行, 您可以通过 `Ctrl+C`停止, 然后运行:
 
@@ -101,7 +101,7 @@ tmux a
 
 以重新连接到 `tmux` 终端.
 
-# 版本更新
+## 版本更新
 
 当您需要更新版本时, 您需要执行:
 
