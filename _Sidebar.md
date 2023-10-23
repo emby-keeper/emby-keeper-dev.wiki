@@ -1,4 +1,11 @@
-## ⚙️ 安装
+## ⚙️ 基础
+- [🏡 首页](https://github.com/embykeeper/embykeeper/wiki)
 - [📖 安装指南](https://github.com/embykeeper/embykeeper/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
-- [🐳 Docker 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-%E9%83%A8%E7%BD%B2)
-- [🏭 Docker Compose 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-Compose-%E9%83%A8%E7%BD%B2)
+  - [🐧 Linux 安装](https://github.com/embykeeper/embykeeper/wiki/Linux-%E5%AE%89%E8%A3%85)
+    - [🐳 Docker 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-%E9%83%A8%E7%BD%B2)
+    - [🏭 Docker Compose 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-Compose-%E9%83%A8%E7%BD%B2)
+    - [📦 Pypi 安装](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E-PyPI-%E5%AE%89%E8%A3%85)
+    - [🏗️ 从源码构建](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E%E6%BA%90%E7%A0%81%E6%9E%84%E5%BB%BA)
+## 🛠️ 配置
+- [🔧 配置文件](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+- [⌨️ 命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0)
