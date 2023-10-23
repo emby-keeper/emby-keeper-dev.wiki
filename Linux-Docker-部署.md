@@ -85,13 +85,13 @@ docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 
 ## 后台运行
 
-为了让 Embykeeper 长期后台运行, 您可以通过 `Ctrl+C`停止, 然后运行:
+为了让 Embykeeper 长期后台运行, 您可以通过 `Ctrl + C`停止, 然后运行:
 
 ```bash
 tmux
 ```
 
-这将启动一个 `tmux` 终端, 您可以在该终端中重新运行上述命令, 并按 Ctrl + B, 松开再按 D, 以脱离 `tmux` 终端.
+这将启动一个 `tmux` 终端, 您可以在该终端中重新运行上述命令, 并按 `Ctrl + B`, 松开再按 `D`, 以脱离 `tmux` 终端.
 
 您随时可以通过运行:
 
