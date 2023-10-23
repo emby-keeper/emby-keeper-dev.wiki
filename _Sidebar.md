@@ -11,4 +11,5 @@
 - [⌨️ 命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0)
 ## 🧙 高级
 - [🤝 参与开发](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91)
+- [⚖️ 许可](https://github.com/embykeeper/embykeeper/wiki/%E8%AE%B8%E5%8F%AF)
 - [🏭 发布周期](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%91%E5%B8%83%E5%91%A8%E6%9C%9F)
