@@ -1,0 +1,116 @@
+# 配置与部署
+
+Embykeeper 可以通过 `docker` 部署, 您需 [安装 docker](https://yeasy.gitbook.io/docker_practice/install), 然后执行:
+
+```bash
+docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
+```
+
+命令将会在 `embykeeper` 目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载).
+
+请您根据模板文件中的注释 (以`#`开头), 配置您的账户信息.
+
+您也可以使用最小配置, 例如:
+
+```toml
+[[telegram]]
+phone = "+8612109347899"
+
+[[emby]]
+url = "https://weiss-griffin.com:443"
+username = "carrie19"
+password = "s*D7MMCpS$"
+```
+
+<details>
+<summary>查看只进行机器人签到的配置</summary>
+
+```toml
+[[telegram]]
+phone = "+8612109347899"
+```
+
+</details>
+
+<details>
+<summary>查看只进行 Emby 模拟观看的配置</summary>
+
+```toml
+[[emby]]
+url = "https://weiss-griffin.com:443"
+username = "carrie19"
+password = "s*D7MMCpS$"
+```
+
+</details>
+
+若您需要连接代理, 还需要在 `config.toml` 中追加代理配置:
+
+```toml
+[proxy]
+hostname = "127.0.0.1"
+port = 1080
+scheme = "socks5"
+```
+
+<details>
+<summary>查看带代理的完整配置</summary>
+
+```toml
+[proxy]
+hostname = "127.0.0.1"
+port = 1080
+scheme = "socks5"
+
+[[telegram]]
+phone = "+8612109347899"
+
+[[emby]]
+url = "https://weiss-griffin.com:443"
+username = "carrie19"
+password = "s*D7MMCpS$"
+```
+
+</details>
+
+随后, 在命令行下执行命令:
+
+```bash
+docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
+```
+
+您将被询问设备验证码以登录, 登录成功后, Embykeeper 将首先执行一次签到和保活, 此后每日进行一次签到和保活.
+
+恭喜您！您已经成功部署了 Embykeeper.
+
+# 后台运行
+
+为了让 Embykeeper 长期后台运行, 您可以通过 `Ctrl+C`停止, 然后运行:
+
+```bash
+tmux
+```
+
+这将启动一个 `tmux` 终端, 您可以在该终端中重新运行上述命令, 并按 Ctrl + B, 松开再按 D, 以脱离 `tmux` 终端.
+
+您随时可以通过运行:
+
+```bash
+tmux a
+```
+
+以重新连接到 `tmux` 终端.
+
+# 版本更新
+
+当您需要更新版本时, 您需要执行:
+
+```bash
+docker pull embykeeper/embykeeper
+```
+
+然后重新运行:
+
+```bash
+docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
+```
