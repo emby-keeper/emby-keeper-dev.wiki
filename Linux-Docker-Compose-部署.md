@@ -101,3 +101,40 @@ services:
 ```
 
 以上配置将执行 `embykeeper -I`, 即启动时不立即执行一次签到和保活, 只启用每日计划任务.
+
+## 与代理软件合用
+
+若您需要与 `clash` 等代理软件合用, 参考 `docker-compose.yml` 为:
+
+```yaml
+version: '3'
+services:
+  embykeeper:
+    container_name: embykeeper
+    image: embykeeper/embykeeper
+    command: '-I'
+    restart: unless-stopped
+    volumes:
+      - ./embykeeper:/app
+    network_mode: host
+  watchtower:
+    container_name: watchtower
+    image: containrrr/watchtower
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:rw
+  clash:
+    container_name: clash
+    image: dreamacro/clash-premium
+    restart: unless-stopped
+    volumes:
+      - ./clash/config.yaml:/root/.config/clash/config.yaml
+      - ./clash:/root/.config/clash/profiles
+    network_mode: host
+  yacd:
+    container_name: yacd
+    image: ghcr.io/haishanh/yacd:master
+    restart: unless-stopped
+    ports:
+      - 8080:80
+```
