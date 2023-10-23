@@ -114,3 +114,15 @@ docker pull embykeeper/embykeeper
 ```bash
 docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 ```
+
+## 命令行参数
+
+Embykeeper 支持多样化的[命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0).
+
+当通过 Docker 部署时, 末尾的所有参数将被传递给 Embykeeper, 例如:
+
+```bash
+docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper -I
+```
+
+将执行 `embykeeper -I`, 即启动时不立即执行一次签到和保活, 只启用每日计划任务.
