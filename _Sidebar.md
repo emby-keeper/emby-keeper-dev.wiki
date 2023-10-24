@@ -1,3 +1,9 @@
+<p align="center">
+  <a href='https://github.com/embykeeper/embykeeper'>
+    <img src="https://github.com/embykeeper/embykeeper/raw/main/images/logo.svg" alt="Embykeeper" />
+  </a>
+</p>
+
 ## ⚙️ 基础
 - [🏡 首页](https://github.com/embykeeper/embykeeper/wiki)
 - [📖 安装指南](https://github.com/embykeeper/embykeeper/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97) **(从这里开始)**
