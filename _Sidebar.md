@@ -16,7 +16,7 @@
   - [👀 群组监控](https://github.com/embykeeper/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E7%BE%A4%E7%BB%84%E7%9B%91%E6%8E%A7)
   - [💬 自动水群](https://github.com/embykeeper/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E8%87%AA%E5%8A%A8%E6%B0%B4%E7%BE%A4)
   - [👑 高级用户](https://github.com/embykeeper/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7)
-  - [🔔 日志推送](https://github.com/embykeeper/embykeeper/wiki/%E6%97%A5%E5%BF%97%E6%8E%A8%E9%80%81)
+  - [🔔 日志推送](https://github.com/embykeeper/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E6%97%A5%E5%BF%97%E6%8E%A8%E9%80%81)
 ## 🧙 高级
 - [🤝 参与开发](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91)
 - [⚖️ 许可](https://github.com/embykeeper/embykeeper/wiki/%E8%AE%B8%E5%8F%AF)
