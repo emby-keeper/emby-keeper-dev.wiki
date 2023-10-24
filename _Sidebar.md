@@ -8,6 +8,7 @@
     - [🏗️ 从源码构建](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E%E6%BA%90%E7%A0%81%E6%9E%84%E5%BB%BA)
   - [☁️ 在线部署](https://github.com/embykeeper/embykeeper/wiki/%E5%9C%A8%E7%BA%BF%E9%83%A8%E7%BD%B2)
 - [❔ 常见问题](https://github.com/embykeeper/embykeeper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [🧾 更新日志](https://github.com/embykeeper/embykeeper/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 ## 🛠️ 核心
 - [🔧 配置文件](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 - [⌨️ 命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0)
