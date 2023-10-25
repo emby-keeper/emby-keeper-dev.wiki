@@ -11,5 +11,5 @@
 除非另外说明, 所有 Wiki 页面始终仅适用于 [Embykeeper 的最新版本](https://github.com/embykeeper/embykeeper/releases). 如果您要查看某个固定时间点的 Wiki 页面, 可以点击每个页面顶部的 [Revisions](https://github.com/embykeeper/embykeeper/wiki/_history) (修订历史), 并选择针对相应 Embykeeper 版本的合适日期. 我们会保留 Embykeeper 当前和主要版本的所有页面.
 
 如果您是新用户，我们建议您从​[安装指南](https://github.com/embykeeper/embykeeper/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)​开始阅读. 您可以在屏幕右侧的边栏中找到所有相关的 Wiki 页面. 我们建议您从顶部开始, 但您也可以随意阅读您感兴趣的部分, Embykeeper 的知识是没有限制的.
-
-如果您需要进一步的帮助，请通过用我们的​ [Telegram 讨论群](https://t.me/embykeeperchat) 获得社区帮助.
+]
+如果您需要进一步的帮助，请通过用我们的​ [Discord 讨论群](https://discord.gg/MzkEy6cj) (推荐) 或 [Telegram 讨论群](https://t.me/embykeeperchat) 获得社区帮助.
