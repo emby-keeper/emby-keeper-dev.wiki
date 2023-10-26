@@ -73,6 +73,28 @@ password = "s*D7MMCpS$"
 
 </details>
 
+若您是高级会员并希望开启群组监控与自动水群功能, 请调节 `[[telegram]]` 账户设置内的 `monitor` 和 `send` 选项.
+
+<details>
+<summary>查看带群组监控与自动水群的完整配置</summary>
+
+```toml
+[[telegram]]
+phone = "+8612109347899"
+send = false # 启用该账号的自动水群功能 (需要高级账号, 谨慎使用)
+monitor = false # 启用该账号的自动监控功能 (需要高级账号)
+
+[[emby]]
+url = "https://weiss-griffin.com:443"
+username = "carrie19"
+password = "s*D7MMCpS$"
+time = [120, 240] # 模拟观看的时长范围 (秒)
+```
+
+</details>
+
+更多配置项详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
+
 随后, 在命令行下执行命令:
 
 ```bash
