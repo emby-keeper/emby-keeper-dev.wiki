@@ -73,7 +73,7 @@ password = "s*D7MMCpS$"
 
 </details>
 
-若您是高级会员并希望开启群组监控与自动水群功能, 请调节 `[[telegram]]` 账户设置内的 `monitor` 和 `send` 选项.
+若您是[高级用户](https://github.com/embykeeper/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7)并希望开启群组监控与自动水群功能, 请调节 `[[telegram]]` 账户设置内的 `monitor` 和 `send` 选项.
 
 <details>
 <summary>查看带群组监控与自动水群的完整配置</summary>
