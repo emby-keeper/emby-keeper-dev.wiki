@@ -12,4 +12,4 @@
 
 如果您是新用户，我们建议您从​[安装指南](https://github.com/embykeeper/embykeeper/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)​开始阅读. 您可以在屏幕右侧的边栏中找到所有相关的 Wiki 页面. 我们建议您从顶部开始, 但您也可以随意阅读您感兴趣的部分, Embykeeper 的知识是没有限制的.
 ]
-如果您需要进一步的帮助，请通过用我们的​ [Discord 讨论群](https://discord.gg/MzkEy6cj) (推荐) 或 [Telegram 讨论群](https://t.me/embykeeperchat) 获得社区帮助.
+如果您需要进一步的帮助，请通过用我们的​ [Telegram 讨论群](https://t.me/embykeeper_chat_bot) 获得社区帮助.
