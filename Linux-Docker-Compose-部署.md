@@ -34,15 +34,7 @@ services:
     volumes:
       - ./embykeeper:/app
     network_mode: host
-  watchtower:
-    container_name: watchtower
-    image: containrrr/watchtower
-    restart: unless-stopped
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:rw
 ```
-
-其中, [watchtower](https://github.com/containrrr/watchtower) 被用于自动更新版本.
 
 然后运行以下命令以启动:
 
@@ -58,15 +50,7 @@ docker-compose up -d
 
 ## 版本更新
 
-`watchtower` 将会自动更新版本镜像, 但您依然需要运行以下命令以完成更新:
-
-```bash
-docker-compose up -d
-```
-
-此时被 `watchtower` 更新的容器将自动重新创建并启动.
-
-如果您没有使用 `watchtower`, 您需要执行:
+您需要在 `docker-compose.yml` 所在目录执行:
 
 ```bash
 docker pull embykeeper/embykeeper
