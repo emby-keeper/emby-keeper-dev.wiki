@@ -4,7 +4,7 @@
 
 **注意**: 您需要先进行过 [通过 Docker 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-%E9%83%A8%E7%BD%B2) 才能通过 Docker Compose 部署.
 
-(这是由于首次登录会命令行请求两步验证码, 登录成功后会生成 `.session` 文件, 随后才能部署为 `docker-compose` 服务)
+(这是由于首次登录会命令行请求两步验证码, 登录成功后会生成 `.login` 文件, 随后才能部署为 `docker-compose` 服务)
 
 您应该已经运行了:
 
@@ -18,7 +18,7 @@ docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 .
 ├── embykeeper
 │   ├── config.toml
-│   └── +xxxxx.session
+│   └── +xxxxx.login
 └── docker-compose.yml
 ```
 
