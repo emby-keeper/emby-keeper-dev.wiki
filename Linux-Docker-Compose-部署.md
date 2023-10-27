@@ -30,6 +30,7 @@ services:
   embykeeper:
     container_name: embykeeper
     image: embykeeper/embykeeper
+    command: '-I'
     restart: unless-stopped
     volumes:
       - ./embykeeper:/app
@@ -76,12 +77,6 @@ services:
     volumes:
       - ./embykeeper:/app
     network_mode: host
-  watchtower:
-    container_name: watchtower
-    image: containrrr/watchtower
-    restart: unless-stopped
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:rw
 ```
 
 以上配置将执行 `embykeeper -I`, 即启动时不立即执行一次签到和保活, 只启用每日计划任务.
