@@ -23,6 +23,11 @@ password = "s*D7MMCpS$"
 ```
 
 <details>
+<summary>查看更多可用配置的简要介绍 (代理, 群组监控, 自动水群等)</summary>
+
+### 更多可用配置
+
+<details>
 <summary>查看只进行机器人签到的配置</summary>
 
 ```toml
@@ -94,6 +99,8 @@ time = [120, 240] # 模拟观看的时长范围 (秒)
 </details>
 
 更多配置项详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
+
+</details>
 
 随后, 在命令行下执行命令:
 
