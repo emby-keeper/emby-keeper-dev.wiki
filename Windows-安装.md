@@ -2,7 +2,7 @@
 
 您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `windows-installer-script.zip` 文件.
 
-![image](https://github.com/embykeeper/embykeeper/assets/17276599/c081e08d-767e-4510-b51d-63e11a3891b6)
+![image](https://github.com/embykeeper/embykeeper/assets/17276599/8942925b-55ac-46c1-a251-5042dbb88841)
 
 解压后运行 `Embykeeper.bat`, Embykeeper 将会自动安装到当前文件夹中.
 
