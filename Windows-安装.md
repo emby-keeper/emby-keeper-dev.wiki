@@ -104,7 +104,7 @@ time = [120, 240] # 模拟观看的时长范围 (秒)
 
 </details>
 
-随后, 重新运行
+随后, 重新运行 `Embykeeper.bat`, 即可启动程序.
 
 您将被询问设备验证码以登录, 登录成功后, Embykeeper 将首先执行一次签到和保活, 此后每日进行一次签到和保活.
 
@@ -114,18 +114,12 @@ time = [120, 240] # 模拟观看的时长范围 (秒)
 
 您可以使用多种工具实现后台运行, 包括 [NSSM](https://nssm.cc/), [AHK](https://superuser.com/a/1106399) 等.
 
-推荐
+您可以自行探索, 但推荐新手用户前台运行, 以观察输出日志.
 
 ## 版本更新
 
-当您需要更新版本时, 您需要执行:
+当您需要更新版本时, 您需要关闭 Embykeeper, 然后运行 `Embykeeper.bat` 同一目录下的 `Update.bat`.
 
-```bash
-docker pull embykeeper/embykeeper
-```
+脚本将提示您更新信息.
 
-然后重新运行:
-
-```bash
-docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
-```
+更新后, 重新运行 `Embykeeper.bat`. 
