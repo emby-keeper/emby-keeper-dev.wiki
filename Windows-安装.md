@@ -6,7 +6,7 @@
 
 解压后运行 `Embykeeper.bat`, Embykeeper 将会自动安装到当前文件夹中.
 
-安装后 Embykeeper 将首次运行并在当前目录下生成 `config.toml` 下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载).
+安装后 Embykeeper 将首次运行并在当前目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载).
 
 请您根据模板文件中的注释 (以`#`开头), 配置您的账户信息.
 
