@@ -8,6 +8,8 @@
 
 您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `windows-installer-script.exe` 文件.
 
+![image](https://github.com/embykeeper/embykeeper/assets/17276599/4b89f75c-3e8f-4664-97cc-331d681f37bc)
+
 运行 `windows-installer-script.exe`, 跟随安装向导安装, 安装后 Embykeeper 将会启动, 并提示修改配置.
 
 您需要跟随打开的模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载) 中的注释 (以`#`开头), 
