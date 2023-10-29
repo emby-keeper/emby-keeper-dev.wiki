@@ -1,4 +1,6 @@
-## 通过脚本安装
+## 通过脚本安装 (推荐)
+
+推荐使用该方式安装, 方便后续更新.
 
 您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `windows-installer-script.zip` 文件.
 
