@@ -7,8 +7,8 @@
     - [📦 PyPI 安装](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E-PyPI-%E5%AE%89%E8%A3%85)
     - [🏗️ 从源码构建](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E%E6%BA%90%E7%A0%81%E6%9E%84%E5%BB%BA)
   - [💻 Windows 安装]()
-    - [⌨️ 脚本安装器安装](https://github.com/embykeeper/embykeeper/wiki/Windows-%E9%80%9A%E8%BF%87%E8%84%9A%E6%9C%AC%E5%AE%89%E8%A3%85) **(推荐)**
-    - [🖱️ 图形安装器安装]()
+    - [⌨️ 自动安装脚本](https://github.com/embykeeper/embykeeper/wiki/Windows-%E9%80%9A%E8%BF%87%E8%84%9A%E6%9C%AC%E5%AE%89%E8%A3%85) **(推荐)**
+    - [🖱️ 安装包]()
   - [☁️ 在线部署](https://github.com/embykeeper/embykeeper/wiki/%E5%9C%A8%E7%BA%BF%E9%83%A8%E7%BD%B2)
 - [❔ 常见问题](https://github.com/embykeeper/embykeeper/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [🧾 更新日志](https://github.com/embykeeper/embykeeper/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
