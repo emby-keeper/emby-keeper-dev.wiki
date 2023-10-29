@@ -6,7 +6,7 @@
     - [🐳 Docker Compose 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-Compose-%E9%83%A8%E7%BD%B2)
     - [📦 PyPI 安装](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E-PyPI-%E5%AE%89%E8%A3%85)
     - [🏗️ 从源码构建](https://github.com/embykeeper/embykeeper/wiki/Linux-%E4%BB%8E%E6%BA%90%E7%A0%81%E6%9E%84%E5%BB%BA)
-  - [💻 Windows 安装]()
+  - [💻 Windows 安装](https://github.com/embykeeper/embykeeper/wiki/Windows-%E5%AE%89%E8%A3%85)
     - [⌨️ 自动安装脚本](https://github.com/embykeeper/embykeeper/wiki/Windows-%E9%80%9A%E8%BF%87%E8%84%9A%E6%9C%AC%E5%AE%89%E8%A3%85) **(推荐)**
     - [🖱️ 安装包](https://github.com/embykeeper/embykeeper/wiki/Windows-%E9%80%9A%E8%BF%87%E5%AE%89%E8%A3%85%E5%8C%85%E5%AE%89%E8%A3%85)
   - [☁️ 在线部署](https://github.com/embykeeper/embykeeper/wiki/%E5%9C%A8%E7%BA%BF%E9%83%A8%E7%BD%B2)
