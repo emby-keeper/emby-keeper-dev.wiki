@@ -23,7 +23,7 @@ username = "carrie19"
 password = "s*D7MMCpS$"
 ```
 
-更多配置详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+更多配置详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
 
 然后, 再次运行:
 
