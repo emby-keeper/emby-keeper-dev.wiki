@@ -16,10 +16,18 @@ docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 [[telegram]]
 phone = "+8612109347899"
 
+[[telegram]]
+phone = "+8618830448246"
+
 [[emby]]
 url = "https://weiss-griffin.com:443"
 username = "carrie19"
 password = "s*D7MMCpS$"
+
+[[emby]]
+url = "https://mcfarland.com:8069"
+username = "lopezchristopher"
+password = "@11aOs4lp7"
 ```
 
 <details>
