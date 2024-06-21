@@ -36,6 +36,7 @@ services:
       - ./embykeeper:/app
     network_mode: host
 ```
+(`network_mode: host` 用于连接主机上的代理, 若您不需要可以忽略)
 
 然后运行以下命令以启动:
 
