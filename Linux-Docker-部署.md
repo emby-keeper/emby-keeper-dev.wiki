@@ -6,6 +6,8 @@ Embykeeper 可以通过 `docker` 部署, 您需 [安装 docker](https://yeasy.gi
 docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 ```
 
+(`--net=host` 用于连接主机上的代理, 若您不需要可以忽略)
+
 命令将会在 `embykeeper` 目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载).
 
 请您根据模板文件中的注释 (以`#`开头), 配置您的账户信息.
