@@ -185,7 +185,7 @@ docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper -
 Embykeeper 提供 `dev` 系列镜像, 您可以运行:
 
 ```bash
-docker run -v $(pwd)/embykeeper-src:/src -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper -I
+docker run -v $(pwd)/embykeeper-src:/src -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper:main-dev -I
 ```
 
 这将在 `./embykeeper-src` 目录挂载源码, `./embykeeper` 目录挂载数据. 您可以直接修改 `./embykeeper-src` 中的源码, 重启容器后程序将据此运行.
