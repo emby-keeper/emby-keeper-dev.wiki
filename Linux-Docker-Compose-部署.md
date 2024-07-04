@@ -76,7 +76,7 @@ services:
 
 我们也提供 GitHub Container Registry (ghcr.io) 的镜像:
 
-```bash
+```yaml
 version: '3'
 services:
   embykeeper:
