@@ -179,3 +179,16 @@ docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper -
 ```
 
 将执行 `embykeeper -I`, 即启动时不立即执行一次签到和保活, 只启用每日计划任务.
+
+## 修改程序源码, 并用 Docker 运行
+
+Embykeeper 提供 `dev` 系列镜像, 您可以运行:
+
+```bash
+mkdir embykeeper
+docker run -v $(pwd)/embykeeper/src:/src -v $(pwd)/embykeeper/data:/app --rm -it --net=host embykeeper/embykeeper -I
+```
+
+这将在 `./embykeeper/src` 目录挂载源码, `./embykeeper/app` 目录挂载数据. 您可以直接修改 `./embykeeper/src` 中的源码, 重启容器后程序将据此运行.
+
+例如, 只要您有基本的编程能力, 您就可以在 `./embykeeper/src/embykeeper/telechecker/bots` 中按照 [WIKI](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91#%E6%AF%8F%E6%97%A5%E7%AD%BE%E5%88%B0%E7%AB%99%E7%82%B9) 提供的方式非常容易地新建一个站点的签到.
