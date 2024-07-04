@@ -154,6 +154,14 @@ docker pull embykeeper/embykeeper
 docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 ```
 
+## 使用旧版本
+
+当您需要使用旧版本 (例如`v1.1.1`) 时, 您需要执行:
+
+```bash
+docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper:v1.1.1
+```
+
 ## 命令行参数
 
 Embykeeper 支持多样化的[命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0).
