@@ -105,3 +105,30 @@ services:
 ```
 
 以上配置将执行 `embykeeper -I`, 即启动时不立即执行一次签到和保活, 只启用每日计划任务.
+
+## 修改程序源码, 并用 Docker Compose 运行
+
+Embykeeper 提供 `dev` 系列镜像, 您可以运行:
+
+您需要新建一个文件 `docker-compose.yml`:
+
+```yaml
+version: '3'
+services:
+  embykeeper:
+    container_name: embykeeper
+    image: embykeeper/embykeeper:main-dev
+    command: '-I'
+    restart: unless-stopped
+    volumes:
+      - ./embykeeper:/app
+      - ./embykeeper-src:/src
+    network_mode: host
+```
+(`network_mode: host` 用于连接主机上的代理, 若您不需要可以忽略)
+
+这将在 `./embykeeper-src` 目录挂载源码, `./embykeeper/app` 目录挂载数据. 您可以直接修改 `./embykeeper-src` 中的源码, 重启容器后程序将据此运行.
+
+例如, 只要您有基本的编程能力, 您就可以在 `./embykeeper-src/embykeeper/telechecker/bots` 中按照 [WIKI](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91#%E6%AF%8F%E6%97%A5%E7%AD%BE%E5%88%B0%E7%AB%99%E7%82%B9) 提供的方式非常容易地新建一个站点的签到.
+
+欢迎您在实现签到器后, 通过 [Pull requests](https://github.com/embykeeper/embykeeper/pulls) 向 Embykeeper 分享你的成果.
