@@ -154,12 +154,18 @@ docker pull embykeeper/embykeeper
 docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper
 ```
 
-## 使用旧版本
+## 使用其他版本
 
 当您需要使用旧版本 (例如`v1.1.1`) 时, 您需要执行:
 
 ```bash
 docker run -v $(pwd)/embykeeper:/app --rm -it --net=host embykeeper/embykeeper:v1.1.1
+```
+
+我们也提供 GitHub Container Registry (ghcr.io) 的镜像:
+
+```bash
+docker run -v $(pwd)/embykeeper:/app --rm -it --net=host ghcr.io/embykeeper/embykeeper
 ```
 
 ## 命令行参数
