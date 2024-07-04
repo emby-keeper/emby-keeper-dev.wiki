@@ -131,4 +131,6 @@ services:
 
 例如, 只要您有基本的编程能力, 您就可以在 `./embykeeper-src/embykeeper/telechecker/bots` 中按照 [WIKI](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91#%E6%AF%8F%E6%97%A5%E7%AD%BE%E5%88%B0%E7%AB%99%E7%82%B9) 提供的方式非常容易地新建一个站点的签到.
 
+**提示**: 如果您需要更新 `dev` 系列构象, 您需要直接在 `./embykeeper-src/` 目录中使用 `git pull`.
+
 欢迎您在实现签到器后, 通过 [Pull requests](https://github.com/embykeeper/embykeeper/pulls) 向 Embykeeper 分享你的成果.
