@@ -61,6 +61,30 @@ docker-compose up -d
 
 以拉取最新版本镜像, 并完成更新.
 
+## 使用其他版本
+
+当您需要使用旧版本 (例如`v1.1.1`) 时, 您需要使用:
+
+```yaml
+version: '3'
+services:
+  embykeeper:
+    container_name: embykeeper
+    image: embykeeper/embykeeper:v1.1.1
+    ....
+```
+
+我们也提供 GitHub Container Registry (ghcr.io) 的镜像:
+
+```bash
+version: '3'
+services:
+  embykeeper:
+    container_name: embykeeper
+    image: ghcr.io/embykeeper/embykeeper
+    ...
+```
+
 ## 命令行参数
 
 Embykeeper 支持多样化的[命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0).
@@ -81,40 +105,3 @@ services:
 ```
 
 以上配置将执行 `embykeeper -I`, 即启动时不立即执行一次签到和保活, 只启用每日计划任务.
-
-## 与代理软件合用
-
-若您需要与 `clash` 等代理软件合用, 参考 `docker-compose.yml` 为:
-
-```yaml
-version: '3'
-services:
-  embykeeper:
-    container_name: embykeeper
-    image: embykeeper/embykeeper
-    command: '-I'
-    restart: unless-stopped
-    volumes:
-      - ./embykeeper:/app
-    network_mode: host
-  watchtower:
-    container_name: watchtower
-    image: containrrr/watchtower
-    restart: unless-stopped
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:rw
-  clash:
-    container_name: clash
-    image: dreamacro/clash-premium
-    restart: unless-stopped
-    volumes:
-      - ./clash/config.yaml:/root/.config/clash/config.yaml
-      - ./clash:/root/.config/clash/profiles
-    network_mode: host
-  yacd:
-    container_name: yacd
-    image: ghcr.io/haishanh/yacd:master
-    restart: unless-stopped
-    ports:
-      - 8080:80
-```
