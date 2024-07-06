@@ -6,7 +6,7 @@
 
 ## 安装教程
 
-您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `windows-installer-script.exe` 文件.
+您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `embykeeper-win-vx.x.x.exe` 文件.
 
 ![image](https://github.com/embykeeper/embykeeper/assets/17276599/4b89f75c-3e8f-4664-97cc-331d681f37bc)
 
