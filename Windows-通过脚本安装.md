@@ -2,13 +2,13 @@
 
 推荐使用该方式安装, 方便后续更新.
 
-您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `embykeeper-win-vx.x.x.zip` 文件 (不是`exe`!).
+您需要转到 [Release](https://github.com/zetxtech/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `embykeeper-win-vx.x.x.zip` 文件 (不是`exe`!).
 
-![image](https://github.com/embykeeper/embykeeper/assets/17276599/8942925b-55ac-46c1-a251-5042dbb88841)
+![image](https://github.com/zetxtech/embykeeper/assets/17276599/8942925b-55ac-46c1-a251-5042dbb88841)
 
 解压后运行 `Embykeeper.bat`, Embykeeper 将会自动安装到当前文件夹中.
 
-安装后 Embykeeper 将首次运行并在当前目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载).
+安装后 Embykeeper 将首次运行并在当前目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/zetxtech/embykeeper/blob/main/config.example.toml)下载).
 
 请您根据模板文件中的注释 (以`#`开头), 配置您的账户信息.
 
@@ -82,7 +82,7 @@ password = "s*D7MMCpS$"
 
 </details>
 
-若您是[高级用户](https://github.com/embykeeper/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7)并希望开启群组监控与自动水群功能, 请调节 `[[telegram]]` 账户设置内的 `monitor` 和 `send` 选项.
+若您是[高级用户](https://github.com/zetxtech/embykeeper/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E-%E2%80%90-%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7)并希望开启群组监控与自动水群功能, 请调节 `[[telegram]]` 账户设置内的 `monitor` 和 `send` 选项.
 
 <details>
 <summary>查看带群组监控与自动水群的完整配置</summary>
@@ -102,7 +102,7 @@ time = [120, 240] # 模拟观看的时长范围 (秒)
 
 </details>
 
-更多配置项详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
+更多配置项详见 [Wiki](https://github.com/zetxtech/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
 
 </details>
 

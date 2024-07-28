@@ -4,4 +4,4 @@
 
 您可以通过 [爱发电](https://afdian.com/a/jackzzs) 赞助, 通过 [Telegram 讨论群](https://t.me/embykeeper_chat_bot) 获得更详尽的帮助.
 
-![Kitty](https://github.com/embykeeper/embykeeper/raw/main/images/kitty.gif)
+![Kitty](https://github.com/zetxtech/embykeeper/raw/main/images/kitty.gif)

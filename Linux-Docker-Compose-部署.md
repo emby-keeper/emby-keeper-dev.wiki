@@ -2,7 +2,7 @@
 
 您可以使用 [docker-compose](https://docs.docker.com/compose/install/standalone/) 部署 Embykeeper.
 
-**注意**: 您需要先进行过 [通过 Docker 部署](https://github.com/embykeeper/embykeeper/wiki/Linux-Docker-%E9%83%A8%E7%BD%B2) 才能通过 Docker Compose 部署.
+**注意**: 您需要先进行过 [通过 Docker 部署](https://github.com/zetxtech/embykeeper/wiki/Linux-Docker-%E9%83%A8%E7%BD%B2) 才能通过 Docker Compose 部署.
 
 (这是由于首次登录会命令行请求两步验证码, 登录成功后会生成 `.login` 文件, 随后才能部署为 `docker-compose` 服务)
 
@@ -87,7 +87,7 @@ services:
 
 ## 命令行参数
 
-Embykeeper 支持多样化的[命令行参数](https://github.com/embykeeper/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0).
+Embykeeper 支持多样化的[命令行参数](https://github.com/zetxtech/embykeeper/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0).
 
 当通过 Docker Compose 部署时, 您需要通过修改 `docker-compose.yml` 中的 `command` 项, 从而调整命令行参数, 例如:
 
@@ -129,8 +129,8 @@ services:
 
 这将在 `./embykeeper-src` 目录挂载源码, `./embykeeper/app` 目录挂载数据. 您可以直接修改 `./embykeeper-src` 中的源码, 重启容器后程序将据此运行.
 
-例如, 只要您有基本的编程能力, 您就可以在 `./embykeeper-src/embykeeper/telechecker/bots` 中按照 [WIKI](https://github.com/embykeeper/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91#%E6%AF%8F%E6%97%A5%E7%AD%BE%E5%88%B0%E7%AB%99%E7%82%B9) 提供的方式非常容易地新建一个站点的签到.
+例如, 只要您有基本的编程能力, 您就可以在 `./embykeeper-src/embykeeper/telechecker/bots` 中按照 [WIKI](https://github.com/zetxtech/embykeeper/wiki/%E5%8F%82%E4%B8%8E%E5%BC%80%E5%8F%91#%E6%AF%8F%E6%97%A5%E7%AD%BE%E5%88%B0%E7%AB%99%E7%82%B9) 提供的方式非常容易地新建一个站点的签到.
 
 **提示**: 如果您需要更新 `dev` 系列构象, 您需要直接在 `./embykeeper-src/` 目录中使用 `git pull`.
 
-欢迎您在实现签到器后, 通过 [Pull requests](https://github.com/embykeeper/embykeeper/pulls) 向 Embykeeper 分享你的成果.
+欢迎您在实现签到器后, 通过 [Pull requests](https://github.com/zetxtech/embykeeper/pulls) 向 Embykeeper 分享你的成果.

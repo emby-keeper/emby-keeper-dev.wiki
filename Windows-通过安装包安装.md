@@ -2,17 +2,17 @@
 
 该安装方式适用于不需要频繁更新的情况, 例如稳定版本.
 
-若您需要更新版本, 推荐使用[自动安装脚本](https://github.com/embykeeper/embykeeper/wiki/Windows-%E9%80%9A%E8%BF%87%E8%84%9A%E6%9C%AC%E5%AE%89%E8%A3%85)方式安装, 方便后续更新.
+若您需要更新版本, 推荐使用[自动安装脚本](https://github.com/zetxtech/embykeeper/wiki/Windows-%E9%80%9A%E8%BF%87%E8%84%9A%E6%9C%AC%E5%AE%89%E8%A3%85)方式安装, 方便后续更新.
 
 ## 安装教程
 
-您需要转到 [Release](https://github.com/embykeeper/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `embykeeper-win-vx.x.x.exe` 文件.
+您需要转到 [Release](https://github.com/zetxtech/embykeeper/releases) 界面, 选择最新版本 (`Latest`), 然后展开 `Assets`, 点击下载 `embykeeper-win-vx.x.x.exe` 文件.
 
-![image](https://github.com/embykeeper/embykeeper/assets/17276599/4b89f75c-3e8f-4664-97cc-331d681f37bc)
+![image](https://github.com/zetxtech/embykeeper/assets/17276599/4b89f75c-3e8f-4664-97cc-331d681f37bc)
 
 运行 `embykeeper-win-vx.x.x.exe`, 跟随安装向导安装, 安装后 Embykeeper 将会启动, 并提示修改配置.
 
-您需要跟随打开的模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载) 中的注释 (以`#`开头), 
+您需要跟随打开的模板 `config.toml` 文件 (您也可以从[这里](https://github.com/zetxtech/embykeeper/blob/main/config.example.toml)下载) 中的注释 (以`#`开头), 
 
 您也可以使用最小配置, 例如:
 
@@ -26,7 +26,7 @@ username = "carrie19"
 password = "s*D7MMCpS$"
 ```
 
-更多配置详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
+更多配置详见 [Wiki](https://github.com/zetxtech/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
 
 保存配置文件后, 按任意键继续, 即可启动程序.
 

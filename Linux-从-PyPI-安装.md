@@ -16,7 +16,7 @@ pip install embykeeper
 embykeeper
 ```
 
-命令将会在 `embykeeper` 目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/embykeeper/embykeeper/blob/main/config.example.toml)下载).
+命令将会在 `embykeeper` 目录下生成模板 `config.toml` 文件 (您也可以从[这里](https://github.com/zetxtech/embykeeper/blob/main/config.example.toml)下载).
 
 请您根据模板文件中的注释 (以`#`开头), 配置您的账户信息.
 
@@ -32,7 +32,7 @@ username = "carrie19"
 password = "s*D7MMCpS$"
 ```
 
-更多配置详见 [Wiki](https://github.com/embykeeper/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
+更多配置详见 [Wiki](https://github.com/zetxtech/embykeeper/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6).
 
 然后, 再次运行:
 
