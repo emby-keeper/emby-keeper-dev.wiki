@@ -108,9 +108,7 @@ services:
 
 ## 修改程序源码, 并用 Docker Compose 运行
 
-Embykeeper 提供 `dev` 系列镜像, 您可以运行:
-
-您需要新建一个文件 `docker-compose.yml`:
+Embykeeper 提供 `dev` 系列镜像, 您需要新建一个文件 `docker-compose.yml`:
 
 ```yaml
 version: '3'
@@ -126,6 +124,12 @@ services:
     network_mode: host
 ```
 (`network_mode: host` 用于连接主机上的代理, 若您不需要可以忽略)
+
+然后运行:
+
+```bash
+docker-compose up -d
+```
 
 这将在 `./embykeeper-src` 目录挂载源码, `./embykeeper/app` 目录挂载数据. 您可以直接修改 `./embykeeper-src` 中的源码, 重启容器后程序将据此运行.
 
